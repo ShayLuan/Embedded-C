@@ -1,0 +1,43 @@
+!SESSION 2026-03-15 11:24:31.037 -----------------------------------------------
+eclipse.buildId=Version 2.0.0
+java.version=21.0.8
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -data F:\Me\Personal Projects\Embedded\Embedded-C\My_Workspace\host
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-03-15 11:24:34.514
+!MESSAGE Log4j2 initialized with config file F:\Me\Personal Projects\Embedded\Embedded-C\My_Workspace\host\.metadata\.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-03-15 11:24:36.752
+!MESSAGE Started RMI Server, listening on port 41337
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-03-15 11:24:38.534
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+COM1
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-03-15 11:24:38.536
+!MESSAGE port: COM1
+!SESSION 2026-03-15 11:26:15.031 -----------------------------------------------
+eclipse.buildId=Version 2.0.0
+java.version=21.0.8
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -data F:\Me\Personal Projects\Embedded\Embedded-C\My_Workspace\host
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-03-15 11:26:17.878
+!MESSAGE Log4j2 initialized with config file F:\Me\Personal Projects\Embedded\Embedded-C\My_Workspace\host\.metadata\.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-03-15 11:26:21.332
+!MESSAGE Started RMI Server, listening on port 41337
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-03-15 11:26:22.628
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+COM1
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-03-15 11:26:22.629
+!MESSAGE port: COM1
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-03-15 11:27:06.901
+!MESSAGE Indexed '000TestProject' (0 sources, 0 headers) in 0.001 sec: 0 declarations; 0 references; 0 unresolved inclusions; 0 syntax errors; 0 unresolved names (0%)

@@ -1,0 +1,53 @@
+!SESSION 2026-03-15 11:21:41.826 -----------------------------------------------
+eclipse.buildId=Version 2.0.0
+java.version=21.0.8
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -data F:\Me\Personal Projects\Embedded\Embedded-C\Instructor\target
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-03-15 11:21:45.433
+!MESSAGE Log4j2 initialized with config file F:\Me\Personal Projects\Embedded\Embedded-C\Instructor\target\.metadata\.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-03-15 11:21:47.871
+!MESSAGE Started RMI Server, listening on port 41337
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-03-15 11:21:49.607
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+COM1
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-03-15 11:21:49.609
+!MESSAGE port: COM1
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-03-15 11:22:34.061
+!MESSAGE Indexed '001HelloWorld' (3 sources, 0 headers) in 0.171 sec: 71 declarations; 49 references; 11 unresolved inclusions; 0 syntax errors; 29 unresolved names (19%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-03-15 11:22:38.116
+!MESSAGE Indexed '008button_ISR' (3 sources, 0 headers) in 0.014 sec: 87 declarations; 65 references; 12 unresolved inclusions; 0 syntax errors; 46 unresolved names (23%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-03-15 11:22:38.602
+!MESSAGE Indexed '009packed_Vsnonpacked' (3 sources, 0 headers) in 0.014 sec: 77 declarations; 69 references; 11 unresolved inclusions; 0 syntax errors; 29 unresolved names (17%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-03-15 11:22:39.445
+!MESSAGE Indexed '003Add' (3 sources, 54 headers) in 0.174 sec: 2,097 declarations; 2,986 references; 0 unresolved inclusions; 1 syntax errors; 2 unresolved names (0.039%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-03-15 11:22:39.605
+!MESSAGE Indexed '004led_on' (3 sources, 0 headers) in 0.008 sec: 72 declarations; 47 references; 11 unresolved inclusions; 0 syntax errors; 30 unresolved names (20%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-03-15 11:22:39.924
+!MESSAGE Indexed '006pin_read' (3 sources, 0 headers) in 0.013 sec: 75 declarations; 52 references; 11 unresolved inclusions; 0 syntax errors; 36 unresolved names (22%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-03-15 11:22:40.356
+!MESSAGE Indexed '011keypad' (3 sources, 0 headers) in 0.008 sec: 79 declarations; 112 references; 12 unresolved inclusions; 0 syntax errors; 40 unresolved names (17%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-03-15 11:22:40.691
+!MESSAGE Indexed '002Sizeof' (3 sources, 55 headers) in 0.115 sec: 2,102 declarations; 2,996 references; 0 unresolved inclusions; 1 syntax errors; 2 unresolved names (0.039%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-03-15 11:22:40.707
+!MESSAGE Indexed '010led_toggle_bitfields' (3 sources, 1 headers) in 0.015 sec: 138 declarations; 62 references; 11 unresolved inclusions; 0 syntax errors; 84 unresolved names (30%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-03-15 11:22:41.133
+!MESSAGE Indexed '007volatile' (3 sources, 0 headers) in 0.005 sec: 71 declarations; 48 references; 11 unresolved inclusions; 0 syntax errors; 26 unresolved names (18%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-03-15 11:22:41.528
+!MESSAGE Indexed '005led_toggle' (3 sources, 53 headers) in 0.116 sec: 1,961 declarations; 2,858 references; 0 unresolved inclusions; 1 syntax errors; 2 unresolved names (0.041%)
