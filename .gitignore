@@ -1,2 +1,16 @@
 /.metadata/
 /Blink_CPP/
+/My_Workspace/host/.metadata/
+/My_Workspace/target/.metadata/
+/Instructor/host/.metadata/
+/Instructor/host/.metadata/
+
+# Ignore all Eclipse metadata folders anywhere in the tree
+**/.metadata/
+**/.recommenders/
+
+# Ignore project-specific binary/log files
+*.log
+*.snap
+*.ini
+
